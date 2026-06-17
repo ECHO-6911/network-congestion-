@@ -14,3 +14,6 @@ __pycache__/
 # System files
 .DS_Store
 network_dataset.csv
+
+# Raw Abilene dataset (~28k XML files, several hundred MB) — download separately
+abilene-TM/
